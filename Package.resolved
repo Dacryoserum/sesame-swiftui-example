@@ -1,0 +1,15 @@
+{
+  "originHash" : "59c5627d655f3a9beeb8ca380a8dd3b0b342e89b3e1fd12039495a0dadd45541",
+  "pins" : [
+    {
+      "identity" : "sesame-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Dacryoserum/sesame-swift.git",
+      "state" : {
+        "revision" : "aed3b3fd257fa61a1f420278e387645712e813b2",
+        "version" : "0.1.2"
+      }
+    }
+  ],
+  "version" : 3
+}
