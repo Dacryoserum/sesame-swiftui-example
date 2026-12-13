@@ -105,8 +105,13 @@ struct Workspace: View {
                     if license.canExport { copy(scheme.css, label: "CSS") }
                 } label: {
                     Label("Copy CSS", systemImage: license.canExport ? "doc.on.doc" : "lock")
+                        .font(.headline)
+                        .padding(.horizontal, 14).padding(.vertical, 7)
+                        .foregroundStyle(license.canExport ? Color.white : Color.secondary)
+                        .background(license.canExport ? Color(.sRGB, red: 0.07, green: 0.41, blue: 0.38)
+                                                    : Color.secondary.opacity(0.10), in: Capsule())
                 }
-                .buttonStyle(.borderedProminent).disabled(!license.canExport)
+                .buttonStyle(.plain).disabled(!license.canExport)
             }
             Divider()
             if license.simulator != nil { controls }

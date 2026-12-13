@@ -2,6 +2,10 @@
 
 **Palette** is a working Mac app with a free color picker and a paid CSS export. It uses the [Sésame Swift SDK](https://github.com/Dacryoserum/sesame-swift) to activate a license key, verify access offline and free a device. You can try the two-Mac limit and replace a broken Mac on a single computer.
 
+| When the third Mac tries to activate | After releasing the old Mac |
+| --- | --- |
+| ![Mac mini is blocked because two Macs already have seats](Images/limit.png) | ![Mac mini is active and the Copy CSS button is enabled](Images/activated.png) |
+
 ## Run on your Mac
 
 You need macOS 14 or later and Swift 6. Xcode or the Command Line Tools work. The first build downloads the SDK. No account, payment provider or API key is needed for the simulator.
